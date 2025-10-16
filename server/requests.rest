@@ -1,0 +1,24 @@
+// Access token - "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZGE3NWIzZDhlODI4NGQ4MWMyZDU1YSIsImlhdCI6MTcyNTU5MzAxMX0.0KX5hSbkXNnGCB4o4idnw2WX-uFXHQHRmbxJIiY6SdE"
+
+# POST http://localhost:5000/signup
+# Content-Type: application/json
+
+# {
+#     "fullname": "jhon",
+#     "email": "jhon@gmail.com",
+#     "password": "John@123"
+# }
+
+POST http://localhost:5000/create-blog
+content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2ZGE3NWIzZDhlODI4NGQ4MWMyZDU1YSIsImlhdCI6MTcyNTU5MzAxMX0.0KX5hSbkXNnGCB4o4idnw2WX-uFXHQHRmbxJIiY6SdE
+
+{
+    "title": "test title",
+    "banner": "https://example.com/image-url",
+    "desc": "this is short desc",
+    "content": {
+        "blocks": [1, 2]
+    },
+    "tags": ["tag1", "tag2"]
+}
